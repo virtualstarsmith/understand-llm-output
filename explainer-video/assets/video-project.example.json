@@ -1,0 +1,23 @@
+{
+  "html": "renderer-template.html",
+  "output": "explainer.mp4",
+  "width": 1280,
+  "height": 720,
+  "fps": 30,
+  "voice": "Microsoft Zira Desktop",
+  "rate": 0,
+  "scenes": [
+    {
+      "narration": "First, a request enters the system. This is the input that starts the process.",
+      "hold_seconds": 0.7
+    },
+    {
+      "narration": "Next, the system applies its rules to the request. This is where the main work happens.",
+      "hold_seconds": 0.7
+    },
+    {
+      "narration": "Finally, the system returns a result to the user. The result may succeed or explain what went wrong.",
+      "hold_seconds": 0.7
+    }
+  ]
+}

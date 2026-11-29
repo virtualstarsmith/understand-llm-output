@@ -1,0 +1,3 @@
+interface:
+  display_name: "Explain Webpage"
+  short_description: "Build interactive HTML explainers"
